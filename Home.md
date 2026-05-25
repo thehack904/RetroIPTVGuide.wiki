@@ -34,11 +34,11 @@ immediately.
 
 | Page | Description |
 |------|-------------|
-| [Installation](Installation.md) | Docker, Linux, Raspberry Pi, and Windows install guides |
-| [Configuration](Configuration.md) | Tuner setup, settings, data directory, environment variables |
-| [Virtual Channels](Virtual-Channels.md) | Overview of all 9 built-in virtual channels |
-| [FAQ](FAQ.md) | Frequently asked questions |
-| [Troubleshooting](Troubleshooting.md) | Common problems and how to fix them |
+| [Installation](../../blob/main/docs/wiki/Installation.md) | Docker, Linux, Raspberry Pi, and Windows install guides |
+| [Configuration](../../blob/main/docs/wiki/Configuration.md) | Tuner setup, settings, data directory, environment variables |
+| [Virtual Channels](../../blob/main/docs/wiki/Virtual-Channels.md) | Overview of all 9 built-in virtual channels |
+| [FAQ](../../blob/main/docs/wiki/FAQ.md) | Frequently asked questions |
+| [Troubleshooting](../../blob/main/docs/wiki/Troubleshooting.md) | Common problems and how to fix them |
 
 ---
 
@@ -46,14 +46,14 @@ immediately.
 
 | Document | Description |
 |----------|-------------|
-| [README.md](../../README.md) | Project overview and quick start |
-| [INSTALL.md](../../INSTALL.md) | Detailed installation instructions |
-| [ARCHITECTURE.md](../../ARCHITECTURE.md) | System architecture |
-| [DATA_FLOW.md](../../DATA_FLOW.md) | How playlists and EPG data are processed |
-| [SECURITY_MODEL.md](../../SECURITY_MODEL.md) | Security design |
-| [CHANGELOG.md](../../CHANGELOG.md) | Release history |
-| [ROADMAP.md](../../ROADMAP.md) | Planned features |
-| [CONTRIBUTING.md](../../CONTRIBUTING.md) | Contribution guidelines |
+| [README.md](../../blob/main/README.md) | Project overview and quick start |
+| [INSTALL.md](../../blob/main/INSTALL.md) | Detailed installation instructions |
+| [ARCHITECTURE.md](../../blob/main/ARCHITECTURE.md) | System architecture |
+| [DATA_FLOW.md](../../blob/main/DATA_FLOW.md) | How playlists and EPG data are processed |
+| [SECURITY_MODEL.md](../../blob/main/SECURITY_MODEL.md) | Security design |
+| [CHANGELOG.md](../../blob/main/CHANGELOG.md) | Release history |
+| [ROADMAP.md](../../blob/main/ROADMAP.md) | Planned features |
+| [CONTRIBUTING.md](../../blob/main/CONTRIBUTING.md) | Contribution guidelines |
 
 ---
 
